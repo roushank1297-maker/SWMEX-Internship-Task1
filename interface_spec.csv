@@ -1,0 +1,4 @@
+sensor_name,unit,data_type,min_value,max_value,description
+voltage,v,float,0,100,voltage sensor reading
+current,A,float,0,50,Current sensor reading
+temperature,degC,float,-40,125,Temperature sensor reading
