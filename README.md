@@ -42,3 +42,5 @@ python validate_interface.py
 
 ## Output
 The validation report is saved in the `outputs` folder.
+
+Project completed and uploaded for task 1 submission
